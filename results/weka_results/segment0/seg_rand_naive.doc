@@ -1,0 +1,182 @@
+=== Run information ===
+
+Scheme:       weka.classifiers.bayes.NaiveBayes 
+Relation:     segment-weka.filters.supervised.instance.SpreadSubsample-M1.0-X0.0-S1
+Instances:    528
+Attributes:   20
+              Region-centroid-col
+              Region-centroid-row
+              Region-pixel-count
+              Short-line-density-5
+              Short-line-density-2
+              Vedge-mean
+              Vegde-sd
+              Hedge-mean
+              Hedge-sd
+              Intensity-mean
+              Rawred-mean
+              Rawblue-mean
+              Rawgreen-mean
+              Exred-mean
+              Exblue-mean
+              Exgreen-mean
+              Value-mean
+              Saturatoin-mean
+              Hue-mean
+              class
+Test mode:    user supplied test set:  size unknown (reading incrementally)
+
+=== Classifier model (full training set) ===
+
+Naive Bayes Classifier
+
+                          Class
+Attribute                     1        0
+                          (0.5)    (0.5)
+=========================================
+Region-centroid-col
+  mean                   91.0372  133.111
+  std. dev.               62.985  72.4295
+  weight sum                 264      264
+  precision               1.2077   1.2077
+
+Region-centroid-row
+  mean                  102.3841 129.5229
+  std. dev.              28.3828  62.9637
+  weight sum                 264      264
+  precision               1.3678   1.3678
+
+Region-pixel-count
+  mean                         9        9
+  std. dev.               0.0017   0.0017
+  weight sum                 264      264
+  precision                 0.01     0.01
+
+Short-line-density-5
+  mean                    0.0219   0.0105
+  std. dev.               0.0529   0.0353
+  weight sum                 264      264
+  precision               0.1111   0.1111
+
+Short-line-density-2
+  mean                    0.0008   0.0059
+  std. dev.               0.0185   0.0267
+  weight sum                 264      264
+  precision               0.1111   0.1111
+
+Vedge-mean
+  mean                    1.1625   1.9162
+  std. dev.               0.7549   2.3047
+  weight sum                 264      264
+  precision               0.0757   0.0757
+
+Vegde-sd
+  mean                    1.0624   2.3426
+  std. dev.               1.3573   7.7973
+  weight sum                 264      264
+  precision               0.2416   0.2416
+
+Hedge-mean
+  mean                    1.4996   2.3162
+  std. dev.               0.9448   2.6443
+  weight sum                 264      264
+  precision                0.062    0.062
+
+Hedge-sd
+  mean                    1.3886   6.5775
+  std. dev.               1.7562  25.3624
+  weight sum                 264      264
+  precision               0.4682   0.4682
+
+Intensity-mean
+  mean                   14.6217  41.5368
+  std. dev.               8.1427   40.355
+  weight sum                 264      264
+  precision               0.3582   0.3582
+
+Rawred-mean
+  mean                   14.8427  36.5998
+  std. dev.               7.0645   37.456
+  weight sum                 264      264
+  precision               0.4796   0.4796
+
+Rawblue-mean
+  mean                   18.5777  48.9704
+  std. dev.              10.8275  45.7065
+  weight sum                 264      264
+  precision               0.4651   0.4651
+
+Rawgreen-mean
+  mean                    10.465  39.0234
+  std. dev.               6.6009  38.3119
+  weight sum                 264      264
+  precision               0.5273   0.5273
+
+Exred-mean
+  mean                    0.6707 -14.8204
+  std. dev.               4.0513  10.6898
+  weight sum                 264      264
+  precision                0.225    0.225
+
+Exblue-mean
+  mean                   11.8111    22.35
+  std. dev.               8.2986  19.9985
+  weight sum                 264      264
+  precision               0.2933   0.2933
+
+Exgreen-mean
+  mean                  -12.4942  -7.5308
+  std. dev.               4.6688  12.4559
+  weight sum                 264      264
+  precision               0.2398   0.2398
+
+Value-mean
+  mean                   18.8369  50.1357
+  std. dev.              10.5357  44.8995
+  weight sum                 264      264
+  precision               0.4725   0.4725
+
+Saturatoin-mean
+  mean                    0.4831   0.4226
+  std. dev.               0.0824   0.2407
+  weight sum                 264      264
+  precision               0.0021   0.0021
+
+Hue-mean
+  mean                   -1.3435  -1.3398
+  std. dev.               0.3639   1.7196
+  weight sum                 264      264
+  precision                0.012    0.012
+
+
+
+Time taken to build model: 0.01 seconds
+
+=== Evaluation on test set ===
+
+Time taken to test model on supplied test set: 0.02 seconds
+
+=== Summary ===
+
+Correctly Classified Instances         398               86.1472 %
+Incorrectly Classified Instances        64               13.8528 %
+Kappa statistic                          0.5942
+Mean absolute error                      0.1416
+Root mean squared error                  0.3609
+Relative absolute error                 28.3112 %
+Root relative squared error             72.1861 %
+Total Number of Instances              462     
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 1.000    0.161    0.504      1.000    0.670      0.650    0.992     0.961     1
+                 0.839    0.000    1.000      0.839    0.912      0.650    0.992     0.999     0
+Weighted Avg.    0.861    0.023    0.930      0.861    0.878      0.650    0.992     0.993     
+
+=== Confusion Matrix ===
+
+   a   b   <-- classified as
+  65   0 |   a = 1
+  64 333 |   b = 0
+

@@ -1,0 +1,105 @@
+=== Run information ===
+
+Scheme:       weka.classifiers.bayes.NaiveBayes 
+Relation:     yeast1
+Instances:    688
+Attributes:   9
+              Mcg
+              Gvh
+              Alm
+              Mit
+              Erl
+              Pox
+              Vac
+              Nuc
+              class
+Test mode:    user supplied test set:  size unknown (reading incrementally)
+
+=== Classifier model (full training set) ===
+
+Naive Bayes Classifier
+
+                 Class
+Attribute            0       1
+                 (0.5)   (0.5)
+===============================
+Mcg
+  mean           0.4967  0.4505
+  std. dev.      0.1363  0.1096
+  weight sum        344     344
+  precision      0.0125  0.0125
+
+Gvh
+  mean           0.5076  0.4538
+  std. dev.      0.1137  0.1096
+  weight sum        344     344
+  precision      0.0112  0.0112
+
+Alm
+  mean           0.4771   0.532
+  std. dev.      0.0954  0.0581
+  weight sum        344     344
+  precision      0.0111  0.0111
+
+Mit
+  mean           0.2595  0.2269
+  std. dev.      0.1319    0.11
+  weight sum        344     344
+  precision      0.0154  0.0154
+
+Erl
+  mean              0.5  0.5029
+  std. dev.      0.0833  0.0833
+  weight sum        344     344
+  precision         0.5     0.5
+
+Pox
+  mean                0       0
+  std. dev.      0.0017  0.0017
+  weight sum        344     344
+  precision        0.01    0.01
+
+Vac
+  mean           0.5075  0.4947
+  std. dev.      0.0572  0.0609
+  weight sum        344     344
+  precision      0.0178  0.0178
+
+Nuc
+  mean           0.2418  0.3277
+  std. dev.       0.063  0.1359
+  weight sum        344     344
+  precision      0.0165  0.0165
+
+
+
+Time taken to build model: 0 seconds
+
+=== Evaluation on test set ===
+
+Time taken to test model on supplied test set: 0.01 seconds
+
+=== Summary ===
+
+Correctly Classified Instances         209               70.3704 %
+Incorrectly Classified Instances        88               29.6296 %
+Kappa statistic                          0.3564
+Mean absolute error                      0.3496
+Root mean squared error                  0.4651
+Relative absolute error                 69.9134 %
+Root relative squared error             93.0191 %
+Total Number of Instances              297     
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.708    0.306    0.852      0.708    0.773      0.369    0.756     0.887     0
+                 0.694    0.292    0.488      0.694    0.573      0.369    0.756     0.511     1
+Weighted Avg.    0.704    0.302    0.748      0.704    0.716      0.369    0.756     0.779     
+
+=== Confusion Matrix ===
+
+   a   b   <-- classified as
+ 150  62 |   a = 0
+  26  59 |   b = 1
+

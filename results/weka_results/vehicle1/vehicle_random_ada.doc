@@ -1,0 +1,294 @@
+=== Run information ===
+
+Scheme:       weka.classifiers.meta.AdaBoostM1 -P 100 -S 1 -I 10 -W weka.classifiers.trees.DecisionStump
+Relation:     vehicle1-weka.filters.supervised.instance.SpreadSubsample-M1.0-X0.0-S1
+Instances:    338
+Attributes:   19
+              Compactness
+              Circularity
+              Distance_circularity
+              Radius_ratio
+              Praxis_aspect_ratio
+              Max_length_aspect_ratio
+              Scatter_ratio
+              Elongatedness
+              Praxis_rectangular
+              Length_rectangular
+              Major_variance
+              Minor_variance
+              Gyration_radius
+              Major_skewness
+              Minor_skewness
+              Minor_kurtosis
+              Major_kurtosis
+              Hollows_ratio
+              class
+Test mode:    user supplied test set:  size unknown (reading incrementally)
+
+=== Classifier model (full training set) ===
+
+AdaBoostM1: Base classifiers and their weights: 
+
+Decision Stump
+
+Classifications
+
+Elongatedness <= 42.5 : 1
+Elongatedness > 42.5 : 0
+Elongatedness is missing : 1
+
+Class distributions
+
+Elongatedness <= 42.5
+1	0	
+0.6721311475409836	0.32786885245901637	
+Elongatedness > 42.5
+1	0	
+0.2967741935483871	0.7032258064516129	
+Elongatedness is missing
+1	0	
+0.5	0.5	
+
+
+Weight: 0.78
+
+Decision Stump
+
+Classifications
+
+Minor_variance <= 721.5 : 1
+Minor_variance > 721.5 : 0
+Minor_variance is missing : 0
+
+Class distributions
+
+Minor_variance <= 721.5
+1	0	
+0.508449133642133	0.49155086635786704	
+Minor_variance > 721.5
+1	0	
+-4.012258817578641E-14	1.0000000000000402	
+Minor_variance is missing
+1	0	
+0.4820673389720222	0.5179326610279777	
+
+
+Weight: 0.14
+
+Decision Stump
+
+Classifications
+
+Minor_variance <= 721.5 : 0
+Minor_variance > 721.5 : 0
+Minor_variance is missing : 0
+
+Class distributions
+
+Minor_variance <= 721.5
+1	0	
+0.47446570079244316	0.5255342992075569	
+Minor_variance > 721.5
+1	0	
+6.503478729744837E-15	0.9999999999999936	
+Minor_variance is missing
+1	0	
+0.45141268753331754	0.5485873124666825	
+
+
+Weight: 0.19
+
+Decision Stump
+
+Classifications
+
+Minor_variance <= 721.5 : 1
+Minor_variance > 721.5 : 0
+Minor_variance is missing : 0
+
+Class distributions
+
+Minor_variance <= 721.5
+1	0	
+0.5231679860556292	0.47683201394437075	
+Minor_variance > 721.5
+1	0	
+-4.644719272086679E-14	1.0000000000000464	
+Minor_variance is missing
+1	0	
+0.4999999999999971	0.5000000000000028	
+
+
+Weight: 0.18
+
+Decision Stump
+
+Classifications
+
+Minor_variance <= 721.5 : 0
+Minor_variance > 721.5 : 0
+Minor_variance is missing : 0
+
+Class distributions
+
+Minor_variance <= 721.5
+1	0	
+0.47879694250581895	0.521203057494181	
+Minor_variance > 721.5
+1	0	
+-1.4743573747208168E-14	1.0000000000000147	
+Minor_variance is missing
+1	0	
+0.4593190078428901	0.54068099215711	
+
+
+Weight: 0.16
+
+Decision Stump
+
+Classifications
+
+Minor_variance <= 721.5 : 1
+Minor_variance > 721.5 : 0
+Minor_variance is missing : 1
+
+Class distributions
+
+Minor_variance <= 721.5
+1	0	
+0.5195453709944249	0.4804546290055751	
+Minor_variance > 721.5
+1	0	
+-4.1612818191477055E-14	1.0000000000000415	
+Minor_variance is missing
+1	0	
+0.5000000000000001	0.4999999999999999	
+
+
+Weight: 0.15
+
+Decision Stump
+
+Classifications
+
+Minor_kurtosis <= 20.5 : 0
+Minor_kurtosis > 20.5 : 1
+Minor_kurtosis is missing : 0
+
+Class distributions
+
+Minor_kurtosis <= 20.5
+1	0	
+0.3980856228431167	0.6019143771568833	
+Minor_kurtosis > 20.5
+1	0	
+0.6575519279465281	0.34244807205347183	
+Minor_kurtosis is missing
+1	0	
+0.46501233890869104	0.534987661091309	
+
+
+Weight: 0.47
+
+Decision Stump
+
+Classifications
+
+Minor_skewness <= 15.5 : 0
+Minor_skewness > 15.5 : 1
+Minor_skewness is missing : 1
+
+Class distributions
+
+Minor_skewness <= 15.5
+1	0	
+0.49707731654484066	0.5029226834551593	
+Minor_skewness > 15.5
+1	0	
+0.9353588610342516	0.06464113896574845	
+Minor_skewness is missing
+1	0	
+0.5225162953578277	0.4774837046421724	
+
+
+Weight: 0.11
+
+Decision Stump
+
+Classifications
+
+Minor_variance <= 721.5 : 1
+Minor_variance > 721.5 : 0
+Minor_variance is missing : 1
+
+Class distributions
+
+Minor_variance <= 721.5
+1	0	
+0.5651362803690616	0.4348637196309384	
+Minor_variance > 721.5
+1	0	
+1.841445773159653E-14	0.9999999999999816	
+Minor_variance is missing
+1	0	
+0.5474346896293854	0.4525653103706147	
+
+
+Weight: 0.32
+
+Decision Stump
+
+Classifications
+
+Praxis_aspect_ratio <= 68.5 : 1
+Praxis_aspect_ratio > 68.5 : 0
+Praxis_aspect_ratio is missing : 0
+
+Class distributions
+
+Praxis_aspect_ratio <= 68.5
+1	0	
+0.5083651163925917	0.4916348836074082	
+Praxis_aspect_ratio > 68.5
+1	0	
+0.1805185483407961	0.8194814516592038	
+Praxis_aspect_ratio is missing
+1	0	
+0.4729397025235902	0.5270602974764098	
+
+
+Weight: 0.17
+
+Number of performed Iterations: 10
+
+
+Time taken to build model: 0.04 seconds
+
+=== Evaluation on test set ===
+
+Time taken to test model on supplied test set: 0 seconds
+
+=== Summary ===
+
+Correctly Classified Instances         116               68.2353 %
+Incorrectly Classified Instances        54               31.7647 %
+Kappa statistic                          0.3268
+Mean absolute error                      0.4193
+Root mean squared error                  0.4612
+Relative absolute error                 83.8557 %
+Root relative squared error             92.2341 %
+Total Number of Instances              170     
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.708    0.328    0.459      0.708    0.557      0.345    0.734     0.504     1
+                 0.672    0.292    0.854      0.672    0.752      0.345    0.734     0.838     0
+Weighted Avg.    0.682    0.302    0.743      0.682    0.697      0.345    0.734     0.744     
+
+=== Confusion Matrix ===
+
+  a  b   <-- classified as
+ 34 14 |  a = 1
+ 40 82 |  b = 0
+

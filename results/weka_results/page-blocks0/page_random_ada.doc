@@ -1,0 +1,286 @@
+=== Run information ===
+
+Scheme:       weka.classifiers.meta.AdaBoostM1 -P 100 -S 1 -I 10 -W weka.classifiers.trees.DecisionStump
+Relation:     page_blocks-weka.filters.supervised.instance.SpreadSubsample-M1.0-X0.0-S1
+Instances:    882
+Attributes:   11
+              Height
+              Lenght
+              Area
+              Eccen
+              P_black
+              P_and
+              Mean_tr
+              Blackpix
+              Blackand
+              Wb_trans
+              class
+Test mode:    user supplied test set:  size unknown (reading incrementally)
+
+=== Classifier model (full training set) ===
+
+AdaBoostM1: Base classifiers and their weights: 
+
+Decision Stump
+
+Classifications
+
+Mean_tr <= 3.615 : 0
+Mean_tr > 3.615 : 1
+Mean_tr is missing : 1
+
+Class distributions
+
+Mean_tr <= 3.615
+1	0	
+0.19037199124726478	0.8096280087527352	
+Mean_tr > 3.615
+1	0	
+0.8329411764705882	0.16705882352941176	
+Mean_tr is missing
+1	0	
+0.5	0.5	
+
+
+Weight: 1.52
+
+Decision Stump
+
+Classifications
+
+Height <= 4.5 : 1
+Height > 4.5 : 0
+Height is missing : 1
+
+Class distributions
+
+Height <= 4.5
+1	0	
+0.9598525862631269	0.04014741373687313	
+Height > 4.5
+1	0	
+0.3586408694613643	0.6413591305386358	
+Height is missing
+1	0	
+0.5197915938177495	0.48020840618225047	
+
+
+Weight: 0.98
+
+Decision Stump
+
+Classifications
+
+Height <= 27.5 : 1
+Height > 27.5 : 1
+Height is missing : 1
+
+Class distributions
+
+Height <= 27.5
+1	0	
+0.5764333719562785	0.4235666280437214	
+Height > 27.5
+1	0	
+0.9888980545135839	0.011101945486415988	
+Height is missing
+1	0	
+0.6573239657184526	0.3426760342815473	
+
+
+Weight: 0.65
+
+Decision Stump
+
+Classifications
+
+Height <= 27.5 : 0
+Height > 27.5 : 1
+Height is missing : 0
+
+Class distributions
+
+Height <= 27.5
+1	0	
+0.4150220336336827	0.5849779663663174	
+Height > 27.5
+1	0	
+0.9789190545448048	0.021080945455195146	
+Height is missing
+1	0	
+0.49999999999999023	0.5000000000000099	
+
+
+Weight: 0.59
+
+Decision Stump
+
+Classifications
+
+Wb_trans <= 20.5 : 1
+Wb_trans > 20.5 : 0
+Wb_trans is missing : 1
+
+Class distributions
+
+Wb_trans <= 20.5
+1	0	
+0.7784956876794491	0.2215043123205509	
+Wb_trans > 20.5
+1	0	
+0.3859321456142687	0.6140678543857313	
+Wb_trans is missing
+1	0	
+0.6100074731798616	0.38999252682013835	
+
+
+Weight: 0.89
+
+Decision Stump
+
+Classifications
+
+Height <= 14.5 : 0
+Height > 14.5 : 1
+Height is missing : 1
+
+Class distributions
+
+Height <= 14.5
+1	0	
+0.4464643919655884	0.5535356080344116	
+Height > 14.5
+1	0	
+0.8999745464706007	0.10002545352939936	
+Height is missing
+1	0	
+0.5974105167155082	0.40258948328449173	
+
+
+Weight: 0.7
+
+Decision Stump
+
+Classifications
+
+P_black <= 0.2015 : 1
+P_black > 0.2015 : 1
+P_black is missing : 1
+
+Class distributions
+
+P_black <= 0.2015
+1	0	
+0.9366014401249004	0.06339855987509949	
+P_black > 0.2015
+1	0	
+0.5808613974209372	0.4191386025790627	
+P_black is missing
+1	0	
+0.6736619211935252	0.32633807880647486	
+
+
+Weight: 0.72
+
+Decision Stump
+
+Classifications
+
+P_black <= 0.2015 : 1
+P_black > 0.2015 : 0
+P_black is missing : 1
+
+Class distributions
+
+P_black <= 0.2015
+1	0	
+0.8773985191870975	0.12260148081290244	
+P_black > 0.2015
+1	0	
+0.40167663486306193	0.5983233651369381	
+P_black is missing
+1	0	
+0.5000000000000008	0.4999999999999993	
+
+
+Weight: 0.65
+
+Decision Stump
+
+Classifications
+
+Height <= 3.5 : 1
+Height > 3.5 : 0
+Height is missing : 1
+
+Class distributions
+
+Height <= 3.5
+1	0	
+0.9118244677128681	0.08817553228713189	
+Height > 3.5
+1	0	
+0.492776891211573	0.5072231087884271	
+Height is missing
+1	0	
+0.601386829685862	0.398613170314138	
+
+
+Weight: 0.46
+
+Decision Stump
+
+Classifications
+
+Eccen <= 0.236 : 1
+Eccen > 0.236 : 1
+Eccen is missing : 1
+
+Class distributions
+
+Eccen <= 0.236
+1	0	
+1.0	0.0	
+Eccen > 0.236
+1	0	
+0.6198513351416489	0.3801486648583511	
+Eccen is missing
+1	0	
+0.6635941899647978	0.3364058100352022	
+
+
+Weight: 0.68
+
+Number of performed Iterations: 10
+
+
+Time taken to build model: 0.08 seconds
+
+=== Evaluation on test set ===
+
+Time taken to test model on supplied test set: 0.01 seconds
+
+=== Summary ===
+
+Correctly Classified Instances         975               89.0411 %
+Incorrectly Classified Instances       120               10.9589 %
+Kappa statistic                          0.5979
+Mean absolute error                      0.1461
+Root mean squared error                  0.2769
+Relative absolute error                 29.2296 %
+Root relative squared error             55.3767 %
+Total Number of Instances             1095     
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.966    0.119    0.496      0.966    0.655      0.645    0.970     0.780     1
+                 0.881    0.034    0.995      0.881    0.935      0.645    0.970     0.996     0
+Weighted Avg.    0.890    0.043    0.942      0.890    0.905      0.645    0.970     0.972     
+
+=== Confusion Matrix ===
+
+   a   b   <-- classified as
+ 114   4 |   a = 1
+ 116 861 |   b = 0
+

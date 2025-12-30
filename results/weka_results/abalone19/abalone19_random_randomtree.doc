@@ -1,0 +1,83 @@
+=== Run information ===
+
+Scheme:       weka.classifiers.trees.RandomTree -K 0 -M 1.0 -V 0.001 -S 1
+Relation:     abalone-weka.filters.supervised.instance.SpreadSubsample-M1.0-X0.0-S1
+Instances:    56
+Attributes:   9
+              Sex
+              Length
+              Diameter
+              Height
+              Whole_weight
+              Shucked_weight
+              Viscera_weight
+              Shell_weight
+              class
+Test mode:    user supplied test set:  size unknown (reading incrementally)
+
+=== Classifier model (full training set) ===
+
+
+RandomTree
+==========
+
+Height < 0.16
+|   Viscera_weight < 0.22
+|   |   Shell_weight < 0.26
+|   |   |   Length < 0.45
+|   |   |   |   Length < 0.4 : 0 (3/0)
+|   |   |   |   Length >= 0.4 : 1 (1/0)
+|   |   |   Length >= 0.45 : 0 (9/0)
+|   |   Shell_weight >= 0.26
+|   |   |   Shucked_weight < 0.35 : 1 (5/0)
+|   |   |   Shucked_weight >= 0.35
+|   |   |   |   Shell_weight < 0.27 : 1 (1/0)
+|   |   |   |   Shell_weight >= 0.27 : 0 (2/0)
+|   Viscera_weight >= 0.22 : 0 (7/0)
+Height >= 0.16
+|   Sex = 0 : 0 (2/0)
+|   Sex = 1
+|   |   Height < 0.19 : 1 (8/0)
+|   |   Height >= 0.19
+|   |   |   Length < 0.67
+|   |   |   |   Diameter < 0.46 : 1 (1/0)
+|   |   |   |   Diameter >= 0.46 : 0 (2/0)
+|   |   |   Length >= 0.67 : 1 (2/0)
+|   Sex = 2
+|   |   Shell_weight < 0.39
+|   |   |   Whole_weight < 1.1 : 1 (4/0)
+|   |   |   Whole_weight >= 1.1 : 0 (3/0)
+|   |   Shell_weight >= 0.39 : 1 (6/0)
+
+Size of the tree : 28
+
+Time taken to build model: 0 seconds
+
+=== Evaluation on test set ===
+
+Time taken to test model on supplied test set: 0.01 seconds
+
+=== Summary ===
+
+Correctly Classified Instances         521               62.3952 %
+Incorrectly Classified Instances       314               37.6048 %
+Kappa statistic                          0.0094
+Mean absolute error                      0.376 
+Root mean squared error                  0.6132
+Relative absolute error                 75.2096 %
+Root relative squared error            122.6455 %
+Total Number of Instances              835     
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.623    0.250    0.998      0.623    0.767      0.053    0.687     0.997     0
+                 0.750    0.377    0.009      0.750    0.019      0.053    0.687     0.008     1
+Weighted Avg.    0.624    0.251    0.993      0.624    0.764      0.053    0.687     0.992     
+
+=== Confusion Matrix ===
+
+   a   b   <-- classified as
+ 518 313 |   a = 0
+   1   3 |   b = 1
+

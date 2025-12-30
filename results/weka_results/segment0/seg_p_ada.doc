@@ -1,0 +1,295 @@
+=== Run information ===
+
+Scheme:       weka.classifiers.meta.AdaBoostM1 -P 100 -S 1 -I 10 -W weka.classifiers.trees.DecisionStump
+Relation:     segment
+Instances:    528
+Attributes:   20
+              Region-centroid-col
+              Region-centroid-row
+              Region-pixel-count
+              Short-line-density-5
+              Short-line-density-2
+              Vedge-mean
+              Vegde-sd
+              Hedge-mean
+              Hedge-sd
+              Intensity-mean
+              Rawred-mean
+              Rawblue-mean
+              Rawgreen-mean
+              Exred-mean
+              Exblue-mean
+              Exgreen-mean
+              Value-mean
+              Saturatoin-mean
+              Hue-mean
+              class
+Test mode:    user supplied test set:  size unknown (reading incrementally)
+
+=== Classifier model (full training set) ===
+
+AdaBoostM1: Base classifiers and their weights: 
+
+Decision Stump
+
+Classifications
+
+Hue-mean <= -1.9863206 : 0
+Hue-mean > -1.9863206 : 1
+Hue-mean is missing : 1
+
+Class distributions
+
+Hue-mean <= -1.9863206
+1	0	
+0.006024096385542169	0.9939759036144579	
+Hue-mean > -1.9863206
+1	0	
+0.7265193370165746	0.27348066298342544	
+Hue-mean is missing
+1	0	
+0.5	0.5	
+
+
+Weight: 1.45
+
+Decision Stump
+
+Classifications
+
+Exgreen-mean <= -5.4444444 : 1
+Exgreen-mean > -5.4444444 : 0
+Exgreen-mean is missing : 0
+
+Class distributions
+
+Exgreen-mean <= -5.4444444
+1	0	
+0.7023633677991139	0.29763663220088615	
+Exgreen-mean > -5.4444444
+1	0	
+0.002096963596711857	0.9979030364032881	
+Exgreen-mean is missing
+1	0	
+0.31224299065420363	0.6877570093457964	
+
+
+Weight: 1.87
+
+Decision Stump
+
+Classifications
+
+Exred-mean <= -4.3888891 : 0
+Exred-mean > -4.3888891 : 1
+Exred-mean is missing : 0
+
+Class distributions
+
+Exred-mean <= -4.3888891
+1	0	
+0.026271888701929893	0.9737281112980701	
+Exred-mean > -4.3888891
+1	0	
+0.5848858732784079	0.4151141267215921	
+Exred-mean is missing
+1	0	
+0.1837874079504003	0.8162125920495997	
+
+
+Weight: 1.85
+
+Decision Stump
+
+Classifications
+
+Exgreen-mean <= -5.0 : 0
+Exgreen-mean > -5.0 : 0
+Exgreen-mean is missing : 0
+
+Class distributions
+
+Exgreen-mean <= -5.0
+1	0	
+0.3157298201069611	0.684270179893039	
+Exgreen-mean > -5.0
+1	0	
+-1.0558649922028346E-17	1.0	
+Exgreen-mean is missing
+1	0	
+0.1648279019330039	0.8351720980669961	
+
+
+Weight: 1.62
+
+Decision Stump
+
+Classifications
+
+Exgreen-mean <= -5.0 : 1
+Exgreen-mean > -5.0 : 0
+Exgreen-mean is missing : 0
+
+Class distributions
+
+Exgreen-mean <= -5.0
+1	0	
+0.7004139663453205	0.2995860336546795	
+Exgreen-mean > -5.0
+1	0	
+-1.2992280317319356E-15	1.0000000000000013	
+Exgreen-mean is missing
+1	0	
+0.4999999999999991	0.5000000000000008	
+
+
+Weight: 1.3
+
+Decision Stump
+
+Classifications
+
+Hue-mean <= -1.94865275 : 0
+Hue-mean > -1.94865275 : 1
+Hue-mean is missing : 0
+
+Class distributions
+
+Hue-mean <= -1.94865275
+1	0	
+0.010961958145472945	0.989038041854527	
+Hue-mean > -1.94865275
+1	0	
+0.5504895380960092	0.4495104619039907	
+Hue-mean is missing
+1	0	
+0.31801095061787504	0.681989049382125	
+
+
+Weight: 1.04
+
+Decision Stump
+
+Classifications
+
+Region-centroid-row <= 149.5 : 0
+Region-centroid-row > 149.5 : 0
+Region-centroid-row is missing : 0
+
+Class distributions
+
+Region-centroid-row <= 149.5
+1	0	
+0.42061827939338053	0.5793817206066195	
+Region-centroid-row > 149.5
+1	0	
+2.1185539934807156E-15	0.9999999999999979	
+Region-centroid-row is missing
+1	0	
+0.22090079650599367	0.7790992034940062	
+
+
+Weight: 1.26
+
+Decision Stump
+
+Classifications
+
+Region-centroid-row <= 149.5 : 1
+Region-centroid-row > 149.5 : 0
+Region-centroid-row is missing : 1
+
+Class distributions
+
+Region-centroid-row <= 149.5
+1	0	
+0.7191378037571722	0.2808621962428279	
+Region-centroid-row > 149.5
+1	0	
+-2.2081120118794067E-16	1.0000000000000002	
+Region-centroid-row is missing
+1	0	
+0.5000000000000022	0.4999999999999976	
+
+
+Weight: 1.42
+
+Decision Stump
+
+Classifications
+
+Saturatoin-mean <= 0.35597520000000005 : 0
+Saturatoin-mean > 0.35597520000000005 : 0
+Saturatoin-mean is missing : 0
+
+Class distributions
+
+Saturatoin-mean <= 0.35597520000000005
+1	0	
+0.0	1.0	
+Saturatoin-mean > 0.35597520000000005
+1	0	
+0.4686511249986966	0.5313488750013033	
+Saturatoin-mean is missing
+1	0	
+0.31066591969378576	0.6893340803062143	
+
+
+Weight: 0.8
+
+Decision Stump
+
+Classifications
+
+Saturatoin-mean <= 0.35597520000000005 : 0
+Saturatoin-mean > 0.35597520000000005 : 1
+Saturatoin-mean is missing : 0
+
+Class distributions
+
+Saturatoin-mean <= 0.35597520000000005
+1	0	
+0.0	1.0	
+Saturatoin-mean > 0.35597520000000005
+1	0	
+0.6618272498837697	0.3381727501162303	
+Saturatoin-mean is missing
+1	0	
+0.49999999999999634	0.5000000000000038	
+
+
+Weight: 1.07
+
+Number of performed Iterations: 10
+
+
+Time taken to build model: 0.04 seconds
+
+=== Evaluation on test set ===
+
+Time taken to test model on supplied test set: 0 seconds
+
+=== Summary ===
+
+Correctly Classified Instances         453               98.0519 %
+Incorrectly Classified Instances         9                1.9481 %
+Kappa statistic                          0.9229
+Mean absolute error                      0.0369
+Root mean squared error                  0.1186
+Relative absolute error                  7.3751 %
+Root relative squared error             23.7227 %
+Total Number of Instances              462     
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.985    0.020    0.889      0.985    0.934      0.925    0.996     0.969     1
+                 0.980    0.015    0.997      0.980    0.989      0.925    0.996     0.999     0
+Weighted Avg.    0.981    0.016    0.982      0.981    0.981      0.925    0.996     0.995     
+
+=== Confusion Matrix ===
+
+   a   b   <-- classified as
+  64   1 |   a = 1
+   8 389 |   b = 0
+

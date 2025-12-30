@@ -1,0 +1,65 @@
+=== Run information ===
+
+Scheme:       weka.classifiers.trees.RandomTree -K 0 -M 1.0 -V 0.001 -S 1
+Relation:     vowel
+Instances:    132
+Attributes:   14
+              TT
+              SpeakerNumber
+              Sex
+              F0
+              F1
+              F2
+              F3
+              F4
+              F5
+              F6
+              F7
+              F8
+              F9
+              Class
+Test mode:    user supplied test set:  size unknown (reading incrementally)
+
+=== Classifier model (full training set) ===
+
+
+RandomTree
+==========
+
+F1 < 0.44 : 1 (57/0)
+F1 >= 0.44
+|   Sex < 0.5 : 0 (66/0)
+|   Sex >= 0.5 : 1 (9/0)
+
+Size of the tree : 5
+
+Time taken to build model: 0 seconds
+
+=== Evaluation on test set ===
+
+Time taken to test model on supplied test set: 0 seconds
+
+=== Summary ===
+
+Correctly Classified Instances         107               54.0404 %
+Incorrectly Classified Instances        91               45.9596 %
+Kappa statistic                          0.1811
+Mean absolute error                      0.4596
+Root mean squared error                  0.6779
+Relative absolute error                 91.9192 %
+Root relative squared error            135.587  %
+Total Number of Instances              198     
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 1.000    0.523    0.209      1.000    0.345      0.316    0.739     0.209     1
+                 0.477    0.000    1.000      0.477    0.646      0.316    0.739     0.937     0
+Weighted Avg.    0.540    0.063    0.904      0.540    0.609      0.316    0.739     0.848     
+
+=== Confusion Matrix ===
+
+  a  b   <-- classified as
+ 24  0 |  a = 1
+ 91 83 |  b = 0
+

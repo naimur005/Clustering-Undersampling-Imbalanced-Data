@@ -1,0 +1,119 @@
+=== Run information ===
+
+Scheme:       weka.classifiers.bayes.NaiveBayes 
+Relation:     page_blocks-weka.filters.supervised.instance.SpreadSubsample-M1.0-X0.0-S1
+Instances:    882
+Attributes:   11
+              Height
+              Lenght
+              Area
+              Eccen
+              P_black
+              P_and
+              Mean_tr
+              Blackpix
+              Blackand
+              Wb_trans
+              class
+Test mode:    user supplied test set:  size unknown (reading incrementally)
+
+=== Classifier model (full training set) ===
+
+Naive Bayes Classifier
+
+                   Class
+Attribute              1         0
+                   (0.5)     (0.5)
+===================================
+Height
+  mean            22.7072    9.9826
+  std. dev.       59.8908    4.6225
+  weight sum          441       441
+  precision        9.4471    9.4471
+
+Lenght
+  mean           113.2957   88.1082
+  std. dev.        160.23  106.7206
+  weight sum          441       441
+  precision        2.1149    2.1149
+
+Area
+  mean          3420.3707  974.2516
+  std. dev.    13985.7125  1748.092
+  weight sum          441       441
+  precision      289.1285  289.1285
+
+Eccen
+  mean            48.0377   10.2723
+  std. dev.       78.7078   18.1824
+  weight sum          441       441
+  precision        0.7536    0.7536
+
+P_black
+  mean             0.5742    0.3415
+  std. dev.        0.3188    0.1278
+  weight sum          441       441
+  precision        0.0021    0.0021
+
+P_and
+  mean             0.7474    0.7805
+  std. dev.        0.2833    0.1534
+  weight sum          441       441
+  precision        0.0023    0.0023
+
+Mean_tr
+  mean            34.5665    1.3471
+  std. dev.      238.0775    4.7087
+  weight sum          441       441
+  precision       10.6081   10.6081
+
+Blackpix
+  mean           942.8126  318.4905
+  std. dev.     3434.7358  716.8545
+  weight sum          441       441
+  precision       80.9069   80.9069
+
+Blackand
+  mean          1405.3208  703.9603
+  std. dev.      4960.454 1243.4836
+  weight sum          441       441
+  precision        88.195    88.195
+
+Wb_trans
+  mean             83.408  109.3361
+  std. dev.      312.5565  133.7613
+  weight sum          441       441
+  precision       13.0528   13.0528
+
+
+
+Time taken to build model: 0.01 seconds
+
+=== Evaluation on test set ===
+
+Time taken to test model on supplied test set: 0.04 seconds
+
+=== Summary ===
+
+Correctly Classified Instances         993               90.6849 %
+Incorrectly Classified Instances       102                9.3151 %
+Kappa statistic                          0.5007
+Mean absolute error                      0.0908
+Root mean squared error                  0.2868
+Relative absolute error                 18.1602 %
+Root relative squared error             57.3542 %
+Total Number of Instances             1095     
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.534    0.048    0.573      0.534    0.553      0.501    0.944     0.646     1
+                 0.952    0.466    0.944      0.952    0.948      0.501    0.944     0.993     0
+Weighted Avg.    0.907    0.421    0.904      0.907    0.905      0.501    0.944     0.956     
+
+=== Confusion Matrix ===
+
+   a   b   <-- classified as
+  63  55 |   a = 1
+  47 930 |   b = 0
+

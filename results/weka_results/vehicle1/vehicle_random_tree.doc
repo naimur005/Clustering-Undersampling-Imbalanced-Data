@@ -1,0 +1,204 @@
+=== Run information ===
+
+Scheme:       weka.classifiers.trees.RandomTree -K 0 -M 1.0 -V 0.001 -S 1
+Relation:     vehicle1-weka.filters.supervised.instance.SpreadSubsample-M1.0-X0.0-S1
+Instances:    338
+Attributes:   19
+              Compactness
+              Circularity
+              Distance_circularity
+              Radius_ratio
+              Praxis_aspect_ratio
+              Max_length_aspect_ratio
+              Scatter_ratio
+              Elongatedness
+              Praxis_rectangular
+              Length_rectangular
+              Major_variance
+              Minor_variance
+              Gyration_radius
+              Major_skewness
+              Minor_skewness
+              Minor_kurtosis
+              Major_kurtosis
+              Hollows_ratio
+              class
+Test mode:    user supplied test set:  size unknown (reading incrementally)
+
+=== Classifier model (full training set) ===
+
+
+RandomTree
+==========
+
+Scatter_ratio < 165.5
+|   Minor_kurtosis < 18.5
+|   |   Circularity < 41.5
+|   |   |   Major_variance < 188.5
+|   |   |   |   Length_rectangular < 138.5
+|   |   |   |   |   Hollows_ratio < 197.5
+|   |   |   |   |   |   Elongatedness < 55.5
+|   |   |   |   |   |   |   Radius_ratio < 155.5
+|   |   |   |   |   |   |   |   Major_variance < 165.5
+|   |   |   |   |   |   |   |   |   Radius_ratio < 130.5
+|   |   |   |   |   |   |   |   |   |   Circularity < 38.5
+|   |   |   |   |   |   |   |   |   |   |   Minor_kurtosis < 2.5 : 0 (2/0)
+|   |   |   |   |   |   |   |   |   |   |   Minor_kurtosis >= 2.5 : 1 (7/0)
+|   |   |   |   |   |   |   |   |   |   Circularity >= 38.5 : 0 (2/0)
+|   |   |   |   |   |   |   |   |   Radius_ratio >= 130.5 : 1 (7/0)
+|   |   |   |   |   |   |   |   Major_variance >= 165.5
+|   |   |   |   |   |   |   |   |   Gyration_radius < 147 : 0 (4/0)
+|   |   |   |   |   |   |   |   |   Gyration_radius >= 147
+|   |   |   |   |   |   |   |   |   |   Compactness < 84.5 : 0 (2/0)
+|   |   |   |   |   |   |   |   |   |   Compactness >= 84.5 : 1 (2/0)
+|   |   |   |   |   |   |   Radius_ratio >= 155.5 : 1 (4/0)
+|   |   |   |   |   |   Elongatedness >= 55.5 : 0 (4/0)
+|   |   |   |   |   Hollows_ratio >= 197.5
+|   |   |   |   |   |   Major_skewness < 65.5
+|   |   |   |   |   |   |   Distance_circularity < 75.5
+|   |   |   |   |   |   |   |   Circularity < 38.5 : 0 (6/0)
+|   |   |   |   |   |   |   |   Circularity >= 38.5
+|   |   |   |   |   |   |   |   |   Scatter_ratio < 123 : 0 (1/0)
+|   |   |   |   |   |   |   |   |   Scatter_ratio >= 123 : 1 (1/0)
+|   |   |   |   |   |   |   Distance_circularity >= 75.5 : 1 (2/0)
+|   |   |   |   |   |   Major_skewness >= 65.5 : 0 (8/0)
+|   |   |   |   Length_rectangular >= 138.5
+|   |   |   |   |   Scatter_ratio < 140.5 : 0 (10/0)
+|   |   |   |   |   Scatter_ratio >= 140.5
+|   |   |   |   |   |   Praxis_aspect_ratio < 59.5 : 1 (1/0)
+|   |   |   |   |   |   Praxis_aspect_ratio >= 59.5 : 0 (4/0)
+|   |   |   Major_variance >= 188.5 : 1 (3/0)
+|   |   Circularity >= 41.5
+|   |   |   Radius_ratio < 146 : 0 (34/0)
+|   |   |   Radius_ratio >= 146
+|   |   |   |   Praxis_aspect_ratio < 61.5
+|   |   |   |   |   Compactness < 97.5
+|   |   |   |   |   |   Length_rectangular < 142.5 : 0 (2/0)
+|   |   |   |   |   |   Length_rectangular >= 142.5
+|   |   |   |   |   |   |   Minor_kurtosis < 13.5
+|   |   |   |   |   |   |   |   Scatter_ratio < 143.5 : 0 (1/0)
+|   |   |   |   |   |   |   |   Scatter_ratio >= 143.5 : 1 (7/0)
+|   |   |   |   |   |   |   Minor_kurtosis >= 13.5 : 0 (2/0)
+|   |   |   |   |   Compactness >= 97.5 : 0 (1/0)
+|   |   |   |   Praxis_aspect_ratio >= 61.5
+|   |   |   |   |   Scatter_ratio < 159 : 0 (22/0)
+|   |   |   |   |   Scatter_ratio >= 159
+|   |   |   |   |   |   Elongatedness < 40.5 : 0 (2/0)
+|   |   |   |   |   |   Elongatedness >= 40.5
+|   |   |   |   |   |   |   Compactness < 94 : 1 (2/0)
+|   |   |   |   |   |   |   Compactness >= 94 : 0 (1/0)
+|   Minor_kurtosis >= 18.5
+|   |   Praxis_aspect_ratio < 67
+|   |   |   Length_rectangular < 141.5
+|   |   |   |   Minor_kurtosis < 30.5
+|   |   |   |   |   Length_rectangular < 129.5
+|   |   |   |   |   |   Minor_variance < 228.5 : 1 (5/0)
+|   |   |   |   |   |   Minor_variance >= 228.5
+|   |   |   |   |   |   |   Radius_ratio < 131 : 0 (3/0)
+|   |   |   |   |   |   |   Radius_ratio >= 131
+|   |   |   |   |   |   |   |   Major_variance < 179.5
+|   |   |   |   |   |   |   |   |   Praxis_aspect_ratio < 57.5
+|   |   |   |   |   |   |   |   |   |   Compactness < 90 : 0 (3/0)
+|   |   |   |   |   |   |   |   |   |   Compactness >= 90
+|   |   |   |   |   |   |   |   |   |   |   Elongatedness < 50.5 : 1 (2/0)
+|   |   |   |   |   |   |   |   |   |   |   Elongatedness >= 50.5 : 0 (1/0)
+|   |   |   |   |   |   |   |   |   Praxis_aspect_ratio >= 57.5 : 1 (4/0)
+|   |   |   |   |   |   |   |   Major_variance >= 179.5 : 0 (2/0)
+|   |   |   |   |   Length_rectangular >= 129.5 : 1 (8/0)
+|   |   |   |   Minor_kurtosis >= 30.5 : 1 (7/0)
+|   |   |   Length_rectangular >= 141.5 : 0 (3/0)
+|   |   Praxis_aspect_ratio >= 67 : 0 (3/0)
+Scatter_ratio >= 165.5
+|   Minor_variance < 721.5
+|   |   Major_variance < 194.5 : 1 (11/0)
+|   |   Major_variance >= 194.5
+|   |   |   Gyration_radius < 151.5 : 0 (7/0)
+|   |   |   Gyration_radius >= 151.5
+|   |   |   |   Radius_ratio < 166 : 0 (3/0)
+|   |   |   |   Radius_ratio >= 166
+|   |   |   |   |   Circularity < 56.5
+|   |   |   |   |   |   Hollows_ratio < 194.5
+|   |   |   |   |   |   |   Compactness < 103 : 0 (4/0)
+|   |   |   |   |   |   |   Compactness >= 103 : 1 (1/0)
+|   |   |   |   |   |   Hollows_ratio >= 194.5
+|   |   |   |   |   |   |   Major_skewness < 72.5
+|   |   |   |   |   |   |   |   Length_rectangular < 144.5 : 1 (10/0)
+|   |   |   |   |   |   |   |   Length_rectangular >= 144.5
+|   |   |   |   |   |   |   |   |   Compactness < 106.5
+|   |   |   |   |   |   |   |   |   |   Praxis_aspect_ratio < 62.5
+|   |   |   |   |   |   |   |   |   |   |   Minor_variance < 585
+|   |   |   |   |   |   |   |   |   |   |   |   Scatter_ratio < 176
+|   |   |   |   |   |   |   |   |   |   |   |   |   Compactness < 95.5 : 1 (1/0)
+|   |   |   |   |   |   |   |   |   |   |   |   |   Compactness >= 95.5 : 0 (1/0)
+|   |   |   |   |   |   |   |   |   |   |   |   Scatter_ratio >= 176 : 1 (7/0)
+|   |   |   |   |   |   |   |   |   |   |   Minor_variance >= 585
+|   |   |   |   |   |   |   |   |   |   |   |   Circularity < 53.5
+|   |   |   |   |   |   |   |   |   |   |   |   |   Circularity < 52.5
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   Praxis_aspect_ratio < 59.5
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   Circularity < 50 : 0 (1/0)
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   Circularity >= 50 : 1 (2/0)
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   Praxis_aspect_ratio >= 59.5 : 0 (4/0)
+|   |   |   |   |   |   |   |   |   |   |   |   |   Circularity >= 52.5 : 1 (2/0)
+|   |   |   |   |   |   |   |   |   |   |   |   Circularity >= 53.5 : 0 (4/0)
+|   |   |   |   |   |   |   |   |   |   Praxis_aspect_ratio >= 62.5
+|   |   |   |   |   |   |   |   |   |   |   Minor_variance < 683.5
+|   |   |   |   |   |   |   |   |   |   |   |   Minor_variance < 673
+|   |   |   |   |   |   |   |   |   |   |   |   |   Major_kurtosis < 191.5
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   Major_variance < 225 : 1 (12/0)
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   Major_variance >= 225
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   Circularity < 51 : 0 (1/0)
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   Circularity >= 51 : 1 (1/0)
+|   |   |   |   |   |   |   |   |   |   |   |   |   Major_kurtosis >= 191.5
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   Gyration_radius < 207
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   Circularity < 46.5
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   Elongatedness < 35.5 : 0 (2/0)
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   Elongatedness >= 35.5 : 1 (1/0)
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   Circularity >= 46.5 : 1 (5/0)
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   Gyration_radius >= 207 : 0 (2/0)
+|   |   |   |   |   |   |   |   |   |   |   |   Minor_variance >= 673 : 0 (2/0)
+|   |   |   |   |   |   |   |   |   |   |   Minor_variance >= 683.5 : 1 (8/0)
+|   |   |   |   |   |   |   |   |   Compactness >= 106.5
+|   |   |   |   |   |   |   |   |   |   Circularity < 54.5
+|   |   |   |   |   |   |   |   |   |   |   Radius_ratio < 187.5
+|   |   |   |   |   |   |   |   |   |   |   |   Circularity < 49.5 : 0 (1/0)
+|   |   |   |   |   |   |   |   |   |   |   |   Circularity >= 49.5 : 1 (3/0)
+|   |   |   |   |   |   |   |   |   |   |   Radius_ratio >= 187.5 : 1 (30/0)
+|   |   |   |   |   |   |   |   |   |   Circularity >= 54.5
+|   |   |   |   |   |   |   |   |   |   |   Scatter_ratio < 218.5 : 0 (1/0)
+|   |   |   |   |   |   |   |   |   |   |   Scatter_ratio >= 218.5 : 1 (1/0)
+|   |   |   |   |   |   |   Major_skewness >= 72.5 : 1 (12/0)
+|   |   |   |   |   Circularity >= 56.5 : 0 (2/0)
+|   Minor_variance >= 721.5 : 0 (11/0)
+
+Size of the tree : 139
+
+Time taken to build model: 0 seconds
+
+=== Evaluation on test set ===
+
+Time taken to test model on supplied test set: 0 seconds
+
+=== Summary ===
+
+Correctly Classified Instances         128               75.2941 %
+Incorrectly Classified Instances        42               24.7059 %
+Kappa statistic                          0.4463
+Mean absolute error                      0.2471
+Root mean squared error                  0.4971
+Relative absolute error                 49.4118 %
+Root relative squared error             99.41   %
+Total Number of Instances              170     
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.729    0.238    0.547      0.729    0.625      0.457    0.746     0.475     1
+                 0.762    0.271    0.877      0.762    0.816      0.457    0.746     0.839     0
+Weighted Avg.    0.753    0.261    0.784      0.753    0.762      0.457    0.746     0.737     
+
+=== Confusion Matrix ===
+
+  a  b   <-- classified as
+ 35 13 |  a = 1
+ 29 93 |  b = 0
+

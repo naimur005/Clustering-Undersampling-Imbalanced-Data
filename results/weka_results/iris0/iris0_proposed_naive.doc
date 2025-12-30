@@ -1,0 +1,77 @@
+=== Run information ===
+
+Scheme:       weka.classifiers.bayes.NaiveBayes 
+Relation:     iris
+Instances:    80
+Attributes:   5
+              SepalLength
+              SepalWidth
+              PetalLength
+              PetalWidth
+              class
+Test mode:    user supplied test set:  size unknown (reading incrementally)
+
+=== Classifier model (full training set) ===
+
+Naive Bayes Classifier
+
+                 Class
+Attribute            1       0
+                 (0.5)   (0.5)
+===============================
+SepalLength
+  mean           4.9965   6.096
+  std. dev.        0.36  0.5719
+  weight sum         40      40
+  precision      0.1208  0.1208
+
+SepalWidth
+  mean           3.3538  2.7953
+  std. dev.      0.3531  0.2819
+  weight sum         40      40
+  precision      0.1059  0.1059
+
+PetalLength
+  mean            1.505    4.83
+  std. dev.      0.1673  0.7036
+  weight sum         40      40
+  precision         0.2     0.2
+
+PetalWidth
+  mean           0.2716  1.6737
+  std. dev.      0.0917   0.463
+  weight sum         40      40
+  precision      0.1263  0.1263
+
+
+
+Time taken to build model: 0 seconds
+
+=== Evaluation on test set ===
+
+Time taken to test model on supplied test set: 0 seconds
+
+=== Summary ===
+
+Correctly Classified Instances          30              100      %
+Incorrectly Classified Instances         0                0      %
+Kappa statistic                          1     
+Mean absolute error                      0     
+Root mean squared error                  0     
+Relative absolute error                  0      %
+Root relative squared error              0      %
+Total Number of Instances               30     
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 1.000    0.000    1.000      1.000    1.000      1.000    1.000     1.000     1
+                 1.000    0.000    1.000      1.000    1.000      1.000    1.000     1.000     0
+Weighted Avg.    1.000    0.000    1.000      1.000    1.000      1.000    1.000     1.000     
+
+=== Confusion Matrix ===
+
+  a  b   <-- classified as
+ 10  0 |  a = 1
+  0 20 |  b = 0
+

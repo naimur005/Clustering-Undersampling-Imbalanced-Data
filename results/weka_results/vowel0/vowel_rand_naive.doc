@@ -1,0 +1,79 @@
+=== Run information ===
+
+Scheme:       weka.classifiers.bayes.BayesNet -D -Q weka.classifiers.bayes.net.search.local.K2 -- -P 1 -S BAYES -E weka.classifiers.bayes.net.estimate.SimpleEstimator -- -A 0.5
+Relation:     vowel0-weka.filters.supervised.instance.SpreadSubsample-M1.0-X0.0-S1
+Instances:    132
+Attributes:   14
+              TT
+              SpeakerNumber
+              Sex
+              F0
+              F1
+              F2
+              F3
+              F4
+              F5
+              F6
+              F7
+              F8
+              F9
+              Class
+Test mode:    user supplied test set:  size unknown (reading incrementally)
+
+=== Classifier model (full training set) ===
+
+Bayes Network Classifier
+not using ADTree
+#attributes=14 #classindex=13
+Network structure (nodes followed by parents)
+TT(1): Class 
+SpeakerNumber(1): Class 
+Sex(1): Class 
+F0(1): Class 
+F1(2): Class 
+F2(2): Class 
+F3(2): Class 
+F4(2): Class 
+F5(2): Class 
+F6(4): Class 
+F7(2): Class 
+F8(1): Class 
+F9(1): Class 
+Class(2): 
+LogScore Bayes: -541.5430814503941
+LogScore BDeu: -562.2821815290421
+LogScore MDL: -571.3302382607707
+LogScore ENTROPY: -524.9436199962
+LogScore AIC: -543.9436199962
+
+
+Time taken to build model: 0.01 seconds
+
+=== Evaluation on test set ===
+
+Time taken to test model on supplied test set: 0 seconds
+
+=== Summary ===
+
+Correctly Classified Instances         187               94.4444 %
+Incorrectly Classified Instances        11                5.5556 %
+Kappa statistic                          0.7526
+Mean absolute error                      0.0846
+Root mean squared error                  0.226 
+Relative absolute error                 16.9294 %
+Root relative squared error             45.2086 %
+Total Number of Instances              198     
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.833    0.040    0.741      0.833    0.784      0.754    0.968     0.735     1
+                 0.960    0.167    0.977      0.960    0.968      0.754    0.968     0.995     0
+Weighted Avg.    0.944    0.151    0.948      0.944    0.946      0.754    0.968     0.964     
+
+=== Confusion Matrix ===
+
+   a   b   <-- classified as
+  20   4 |   a = 1
+   7 167 |   b = 0
+

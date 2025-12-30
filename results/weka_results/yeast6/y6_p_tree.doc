@@ -1,0 +1,72 @@
+=== Run information ===
+
+Scheme:       weka.classifiers.trees.RandomTree -K 0 -M 1.0 -V 0.001 -S 1
+Relation:     yeast1
+Instances:    54
+Attributes:   9
+              Mcg
+              Gvh
+              Alm
+              Mit
+              Erl
+              Pox
+              Vac
+              Nuc
+              class
+Test mode:    user supplied test set:  size unknown (reading incrementally)
+
+=== Classifier model (full training set) ===
+
+
+RandomTree
+==========
+
+Mit < 0.23
+|   Gvh < 0.56 : 0 (11/0)
+|   Gvh >= 0.56
+|   |   Alm < 0.47 : 0 (3/0)
+|   |   Alm >= 0.47
+|   |   |   Vac < 0.48 : 0 (1/0)
+|   |   |   Vac >= 0.48 : 1 (2/0)
+Mit >= 0.23
+|   Gvh < 0.57
+|   |   Vac < 0.48
+|   |   |   Mit < 0.31
+|   |   |   |   Gvh < 0.45 : 1 (1/0)
+|   |   |   |   Gvh >= 0.45 : 0 (1/0)
+|   |   |   Mit >= 0.31 : 0 (3/0)
+|   |   Vac >= 0.48 : 0 (8/0)
+|   Gvh >= 0.57 : 1 (24/0)
+
+Size of the tree : 17
+
+Time taken to build model: 0 seconds
+
+=== Evaluation on test set ===
+
+Time taken to test model on supplied test set: 0 seconds
+
+=== Summary ===
+
+Correctly Classified Instances         234               78.7879 %
+Incorrectly Classified Instances        63               21.2121 %
+Kappa statistic                          0.1175
+Mean absolute error                      0.2121
+Root mean squared error                  0.4606
+Relative absolute error                 42.4242 %
+Root relative squared error             92.1132 %
+Total Number of Instances              297     
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.789    0.250    0.991      0.789    0.879      0.209    0.769     0.987     0
+                 0.750    0.211    0.090      0.750    0.160      0.209    0.769     0.074     1
+Weighted Avg.    0.788    0.249    0.967      0.788    0.859      0.209    0.769     0.963     
+
+=== Confusion Matrix ===
+
+   a   b   <-- classified as
+ 228  61 |   a = 0
+   2   6 |   b = 1
+

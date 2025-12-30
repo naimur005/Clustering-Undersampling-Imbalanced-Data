@@ -1,0 +1,67 @@
+=== Run information ===
+
+Scheme:       weka.classifiers.trees.RandomTree -K 0 -M 1.0 -V 0.001 -S 1
+Relation:     abalone
+Instances:    56
+Attributes:   9
+              Sex
+              Length
+              Diameter
+              Height
+              Whole_weight
+              Shucked_weight
+              Viscera_weight
+              Shell_weight
+              class
+Test mode:    user supplied test set:  size unknown (reading incrementally)
+
+=== Classifier model (full training set) ===
+
+
+RandomTree
+==========
+
+Sex = 0 : 1 (2/0)
+Sex = 1
+|   Diameter < 0.3 : 0 (10/0)
+|   Diameter >= 0.3
+|   |   Shell_weight < 0.37 : 1 (9/0)
+|   |   Shell_weight >= 0.37
+|   |   |   Whole_weight < 1.68
+|   |   |   |   Whole_weight < 1.52 : 1 (1/0)
+|   |   |   |   Whole_weight >= 1.52 : 0 (18/0)
+|   |   |   Whole_weight >= 1.68 : 1 (3/0)
+Sex = 2 : 1 (13/0)
+
+Size of the tree : 12
+
+Time taken to build model: 0 seconds
+
+=== Evaluation on test set ===
+
+Time taken to test model on supplied test set: 0 seconds
+
+=== Summary ===
+
+Correctly Classified Instances          36                4.3114 %
+Incorrectly Classified Instances       799               95.6886 %
+Kappa statistic                          0.0004
+Mean absolute error                      0.9569
+Root mean squared error                  0.9782
+Relative absolute error                191.3772 %
+Root relative squared error            195.6411 %
+Total Number of Instances              835     
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.039    0.000    1.000      0.039    0.074      0.014    0.519     0.995     0
+                 1.000    0.961    0.005      1.000    0.010      0.014    0.519     0.005     1
+Weighted Avg.    0.043    0.005    0.995      0.043    0.074      0.014    0.519     0.991     
+
+=== Confusion Matrix ===
+
+   a   b   <-- classified as
+  32 799 |   a = 0
+   0   4 |   b = 1
+

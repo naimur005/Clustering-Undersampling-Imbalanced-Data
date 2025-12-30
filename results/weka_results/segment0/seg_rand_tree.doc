@@ -1,0 +1,79 @@
+=== Run information ===
+
+Scheme:       weka.classifiers.trees.RandomTree -K 0 -M 1.0 -V 0.001 -S 1
+Relation:     segment-weka.filters.supervised.instance.SpreadSubsample-M1.0-X0.0-S1
+Instances:    528
+Attributes:   20
+              Region-centroid-col
+              Region-centroid-row
+              Region-pixel-count
+              Short-line-density-5
+              Short-line-density-2
+              Vedge-mean
+              Vegde-sd
+              Hedge-mean
+              Hedge-sd
+              Intensity-mean
+              Rawred-mean
+              Rawblue-mean
+              Rawgreen-mean
+              Exred-mean
+              Exblue-mean
+              Exgreen-mean
+              Value-mean
+              Saturatoin-mean
+              Hue-mean
+              class
+Test mode:    user supplied test set:  size unknown (reading incrementally)
+
+=== Classifier model (full training set) ===
+
+
+RandomTree
+==========
+
+Hue-mean < -1.89
+|   Rawgreen-mean < 21.44
+|   |   Hue-mean < -2.02 : 0 (72/0)
+|   |   Hue-mean >= -2.02
+|   |   |   Region-centroid-col < 91.5 : 1 (4/0)
+|   |   |   Region-centroid-col >= 91.5 : 0 (5/0)
+|   Rawgreen-mean >= 21.44 : 0 (131/0)
+Hue-mean >= -1.89
+|   Exgreen-mean < -2.56
+|   |   Intensity-mean < 32.8 : 1 (260/0)
+|   |   Intensity-mean >= 32.8 : 0 (6/0)
+|   Exgreen-mean >= -2.56 : 0 (50/0)
+
+Size of the tree : 13
+
+Time taken to build model: 0.01 seconds
+
+=== Evaluation on test set ===
+
+Time taken to test model on supplied test set: 0.01 seconds
+
+=== Summary ===
+
+Correctly Classified Instances         457               98.9177 %
+Incorrectly Classified Instances         5                1.0823 %
+Kappa statistic                          0.9566
+Mean absolute error                      0.0108
+Root mean squared error                  0.104 
+Relative absolute error                  2.1645 %
+Root relative squared error             20.8063 %
+Total Number of Instances              462     
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 1.000    0.013    0.929      1.000    0.963      0.958    0.994     0.929     1
+                 0.987    0.000    1.000      0.987    0.994      0.958    0.994     0.998     0
+Weighted Avg.    0.989    0.002    0.990      0.989    0.989      0.958    0.994     0.988     
+
+=== Confusion Matrix ===
+
+   a   b   <-- classified as
+  65   0 |   a = 1
+   5 392 |   b = 0
+

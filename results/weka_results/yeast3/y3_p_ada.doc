@@ -1,0 +1,284 @@
+=== Run information ===
+
+Scheme:       weka.classifiers.meta.AdaBoostM1 -P 100 -S 1 -I 10 -W weka.classifiers.trees.DecisionStump
+Relation:     yeast1
+Instances:    252
+Attributes:   9
+              Mcg
+              Gvh
+              Alm
+              Mit
+              Erl
+              Pox
+              Vac
+              Nuc
+              class
+Test mode:    user supplied test set:  size unknown (reading incrementally)
+
+=== Classifier model (full training set) ===
+
+AdaBoostM1: Base classifiers and their weights: 
+
+Decision Stump
+
+Classifications
+
+Alm <= 0.455 : 1
+Alm > 0.455 : 0
+Alm is missing : 0
+
+Class distributions
+
+Alm <= 0.455
+0	1	
+0.11851851851851852	0.8814814814814815	
+Alm > 0.455
+0	1	
+0.9401709401709402	0.05982905982905983	
+Alm is missing
+0	1	
+0.5	0.5	
+
+
+Weight: 2.3
+
+Decision Stump
+
+Classifications
+
+Alm <= 0.505 : 1
+Alm > 0.505 : 0
+Alm is missing : 0
+
+Class distributions
+
+Alm <= 0.505
+0	1	
+0.49546617065798654	0.5045338293420134	
+Alm > 0.505
+0	1	
+0.9999999999999979	2.190739401425867E-15	
+Alm is missing
+0	1	
+0.5880007594456051	0.4119992405543949	
+
+
+Weight: 0.39
+
+Decision Stump
+
+Classifications
+
+Mcg <= 0.585 : 0
+Mcg > 0.585 : 0
+Mcg is missing : 0
+
+Class distributions
+
+Mcg <= 0.585
+0	1	
+0.5263180140153773	0.47368198598462274	
+Mcg > 0.585
+0	1	
+0.9624292429417973	0.037570757058202675	
+Mcg is missing
+0	1	
+0.6540178571428583	0.3459821428571417	
+
+
+Weight: 0.64
+
+Decision Stump
+
+Classifications
+
+Mcg <= 0.605 : 1
+Mcg > 0.605 : 0
+Mcg is missing : 0
+
+Class distributions
+
+Mcg <= 0.605
+0	1	
+0.37401093653022327	0.6259890634697767	
+Mcg > 0.605
+0	1	
+0.9404355191609622	0.05956448083903783	
+Mcg is missing
+0	1	
+0.5000000000000032	0.49999999999999684	
+
+
+Weight: 0.83
+
+Decision Stump
+
+Classifications
+
+Alm <= 0.505 : 0
+Alm > 0.505 : 0
+Alm is missing : 0
+
+Class distributions
+
+Alm <= 0.505
+0	1	
+0.5465991958775482	0.4534008041224518	
+Alm > 0.505
+0	1	
+1.0000000000000013	-1.1706721367037717E-15	
+Alm is missing
+0	1	
+0.6285018415113153	0.3714981584886847	
+
+
+Weight: 0.53
+
+Decision Stump
+
+Classifications
+
+Alm <= 0.505 : 1
+Alm > 0.505 : 0
+Alm is missing : 0
+
+Class distributions
+
+Alm <= 0.505
+0	1	
+0.416087453363697	0.583912546636303	
+Alm > 0.505
+0	1	
+1.0000000000000042	-4.071258418607887E-15	
+Alm is missing
+0	1	
+0.5000000000000021	0.4999999999999979	
+
+
+Weight: 0.59
+
+Decision Stump
+
+Classifications
+
+Mcg <= 0.665 : 0
+Mcg > 0.665 : 0
+Mcg is missing : 0
+
+Class distributions
+
+Mcg <= 0.665
+0	1	
+0.5569555252523646	0.4430444747476354	
+Mcg > 0.665
+0	1	
+0.9999999999999996	3.998820449667344E-16	
+Mcg is missing
+0	1	
+0.6116247772912823	0.3883752227087178	
+
+
+Weight: 0.45
+
+Decision Stump
+
+Classifications
+
+Mcg <= 0.665 : 1
+Mcg > 0.665 : 0
+Mcg is missing : 1
+
+Class distributions
+
+Mcg <= 0.665
+0	1	
+0.44390419856177477	0.5560958014382251	
+Mcg > 0.665
+0	1	
+0.9999999999999997	3.319269690868323E-16	
+Mcg is missing
+0	1	
+0.4999999999999964	0.5000000000000037	
+
+
+Weight: 0.41
+
+Decision Stump
+
+Classifications
+
+Alm <= 0.505 : 0
+Alm > 0.505 : 0
+Alm is missing : 0
+
+Class distributions
+
+Alm <= 0.505
+0	1	
+0.5308053308465104	0.4691946691534897	
+Alm > 0.505
+0	1	
+0.9999999999999948	5.290864766942119E-15	
+Alm is missing
+0	1	
+0.5839396359650778	0.41606036403492214	
+
+
+Weight: 0.34
+
+Decision Stump
+
+Classifications
+
+Alm <= 0.505 : 1
+Alm > 0.505 : 0
+Alm is missing : 0
+
+Class distributions
+
+Alm <= 0.505
+0	1	
+0.4463103748727172	0.5536896251272828	
+Alm > 0.505
+0	1	
+0.9999999999999961	3.852845158477133E-15	
+Alm is missing
+0	1	
+0.5000000000000009	0.4999999999999992	
+
+
+Weight: 0.39
+
+Number of performed Iterations: 10
+
+
+Time taken to build model: 0.01 seconds
+
+=== Evaluation on test set ===
+
+Time taken to test model on supplied test set: 0 seconds
+
+=== Summary ===
+
+Correctly Classified Instances         257               86.532  %
+Incorrectly Classified Instances        40               13.468  %
+Kappa statistic                          0.5781
+Mean absolute error                      0.1503
+Root mean squared error                  0.3051
+Relative absolute error                 30.0592 %
+Root relative squared error             61.0203 %
+Total Number of Instances              297     
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.846    0.000    1.000      0.846    0.917      0.638    0.957     0.990     0
+                 1.000    0.154    0.481      1.000    0.649      0.638    0.957     0.626     1
+Weighted Avg.    0.865    0.019    0.935      0.865    0.883      0.638    0.957     0.945     
+
+=== Confusion Matrix ===
+
+   a   b   <-- classified as
+ 220  40 |   a = 0
+   0  37 |   b = 1
+

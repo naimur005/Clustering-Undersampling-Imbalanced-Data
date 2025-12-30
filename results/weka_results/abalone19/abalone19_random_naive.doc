@@ -1,0 +1,105 @@
+=== Run information ===
+
+Scheme:       weka.classifiers.bayes.NaiveBayes 
+Relation:     abalone-weka.filters.supervised.instance.SpreadSubsample-M1.0-X0.0-S1
+Instances:    56
+Attributes:   9
+              Sex
+              Length
+              Diameter
+              Height
+              Whole_weight
+              Shucked_weight
+              Viscera_weight
+              Shell_weight
+              class
+Test mode:    user supplied test set:  size unknown (reading incrementally)
+
+=== Classifier model (full training set) ===
+
+Naive Bayes Classifier
+
+                   Class
+Attribute              0       1
+                   (0.5)   (0.5)
+=================================
+Sex
+  0                   6.0     3.0
+  1                  17.0    14.0
+  2                   8.0    14.0
+  [total]            31.0    31.0
+
+Length
+  mean             0.5393  0.5985
+  std. dev.        0.0945  0.0668
+  weight sum           28      28
+  precision        0.0126  0.0126
+
+Diameter
+  mean             0.4195  0.4731
+  std. dev.        0.0785  0.0618
+  weight sum           28      28
+  precision         0.011   0.011
+
+Height
+  mean             0.1431  0.1709
+  std. dev.         0.032  0.0234
+  weight sum           28      28
+  precision        0.0076  0.0076
+
+Whole_weight
+  mean             0.8514  1.1739
+  std. dev.        0.3995  0.3801
+  weight sum           28      28
+  precision        0.0336  0.0336
+
+Shucked_weight
+  mean             0.3846  0.4392
+  std. dev.        0.1614  0.1741
+  weight sum           28      28
+  precision        0.0143  0.0143
+
+Viscera_weight
+  mean             0.1966   0.254
+  std. dev.        0.1024  0.1011
+  weight sum           28      28
+  precision        0.0085  0.0085
+
+Shell_weight
+  mean             0.2406  0.3672
+  std. dev.         0.106   0.109
+  weight sum           28      28
+  precision        0.0124  0.0124
+
+
+
+Time taken to build model: 0 seconds
+
+=== Evaluation on test set ===
+
+Time taken to test model on supplied test set: 0.01 seconds
+
+=== Summary ===
+
+Correctly Classified Instances         505               60.479  %
+Incorrectly Classified Instances       330               39.521  %
+Kappa statistic                          0.0085
+Mean absolute error                      0.392 
+Root mean squared error                  0.5839
+Relative absolute error                 78.3977 %
+Root relative squared error            116.7748 %
+Total Number of Instances              835     
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.604    0.250    0.998      0.604    0.753      0.050    0.692     0.998     0
+                 0.750    0.396    0.009      0.750    0.018      0.050    0.692     0.017     1
+Weighted Avg.    0.605    0.251    0.993      0.605    0.749      0.050    0.692     0.993     
+
+=== Confusion Matrix ===
+
+   a   b   <-- classified as
+ 502 329 |   a = 0
+   1   3 |   b = 1
+

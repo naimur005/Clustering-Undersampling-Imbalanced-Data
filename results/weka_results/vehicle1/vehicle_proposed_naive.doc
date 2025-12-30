@@ -1,0 +1,175 @@
+=== Run information ===
+
+Scheme:       weka.classifiers.bayes.NaiveBayes 
+Relation:     vehicle1
+Instances:    338
+Attributes:   19
+              Compactness
+              Circularity
+              Distance_circularity
+              Radius_ratio
+              Praxis_aspect_ratio
+              Max_length_aspect_ratio
+              Scatter_ratio
+              Elongatedness
+              Praxis_rectangular
+              Length_rectangular
+              Major_variance
+              Minor_variance
+              Gyration_radius
+              Major_skewness
+              Minor_skewness
+              Minor_kurtosis
+              Major_kurtosis
+              Hollows_ratio
+              class
+Test mode:    user supplied test set:  size unknown (reading incrementally)
+
+=== Classifier model (full training set) ===
+
+Naive Bayes Classifier
+
+                             Class
+Attribute                        1        0
+                             (0.5)    (0.5)
+============================================
+Compactness
+  mean                      97.6979  90.0089
+  std. dev.                  9.0457   6.3054
+  weight sum                    169      169
+  precision                  1.0488   1.0488
+
+Circularity
+  mean                      45.6627  42.0947
+  std. dev.                  6.9307   4.2666
+  weight sum                    169      169
+  precision                       1        1
+
+Distance_circularity
+  mean                      89.1321  74.1486
+  std. dev.                 16.1389  12.1057
+  weight sum                    169      169
+  precision                  1.1111   1.1111
+
+Radius_ratio
+  mean                     182.5098 157.5298
+  std. dev.                 30.4598  37.1411
+  weight sum                    169      169
+  precision                  1.8957   1.8957
+
+Praxis_aspect_ratio
+  mean                      61.3924  62.2254
+  std. dev.                  4.5085  12.2891
+  weight sum                    169      169
+  precision                  2.6563   2.6563
+
+Max_length_aspect_ratio
+  mean                       8.9728   9.2142
+  std. dev.                  2.4671   8.5823
+  weight sum                    169      169
+  precision                     3.4      3.4
+
+Scatter_ratio
+  mean                     180.0997 150.1358
+  std. dev.                 31.3624  21.9774
+  weight sum                    169      169
+  precision                   1.163    1.163
+
+Elongatedness
+  mean                      38.2908  45.1302
+  std. dev.                  7.3344   5.9124
+  weight sum                    169      169
+  precision                  1.0357   1.0357
+
+Praxis_rectangular
+  mean                      21.4675  19.1598
+  std. dev.                  2.4375   1.6185
+  weight sum                    169      169
+  precision                       1        1
+
+Length_rectangular
+  mean                     148.9481 142.1842
+  std. dev.                 16.3101   9.1364
+  weight sum                    169      169
+  precision                  1.0364   1.0364
+
+Major_variance
+  mean                     197.6028 173.7822
+  std. dev.                 27.6035  24.8215
+  weight sum                    169      169
+  precision                  1.5055   1.5055
+
+Minor_variance
+  mean                     496.2684 342.4189
+  std. dev.                162.7449 111.2327
+  weight sum                    169      169
+  precision                  2.2957   2.2957
+
+Gyration_radius
+  mean                     179.5305 160.1978
+  std. dev.                 34.4564  26.1673
+  weight sum                    169      169
+  precision                  1.1842   1.1842
+
+Major_skewness
+  mean                      69.2965  73.9461
+  std. dev.                  5.0675  10.4528
+  weight sum                    169      169
+  precision                  1.8889   1.8889
+
+Minor_skewness
+  mean                       7.5089   5.6864
+  std. dev.                  5.7893   4.1083
+  weight sum                    169      169
+  precision                       1        1
+
+Minor_kurtosis
+  mean                      15.6697  11.2406
+  std. dev.                  9.8813   8.2683
+  weight sum                    169      169
+  precision                  1.0513   1.0513
+
+Major_kurtosis
+  mean                     190.0473 189.0473
+  std. dev.                  5.0004   7.4411
+  weight sum                    169      169
+  precision                       1        1
+
+Hollows_ratio
+  mean                     198.5207 194.6509
+  std. dev.                  6.3573    8.724
+  weight sum                    169      169
+  precision                       1        1
+
+
+
+Time taken to build model: 0 seconds
+
+=== Evaluation on test set ===
+
+Time taken to test model on supplied test set: 0 seconds
+
+=== Summary ===
+
+Correctly Classified Instances         108               63.5294 %
+Incorrectly Classified Instances        62               36.4706 %
+Kappa statistic                          0.227 
+Mean absolute error                      0.3736
+Root mean squared error                  0.5944
+Relative absolute error                 74.7231 %
+Root relative squared error            118.8731 %
+Total Number of Instances              170     
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.625    0.361    0.405      0.625    0.492      0.240    0.601     0.345     1
+                 0.639    0.375    0.813      0.639    0.716      0.240    0.601     0.750     0
+Weighted Avg.    0.635    0.371    0.698      0.635    0.652      0.240    0.601     0.636     
+
+=== Confusion Matrix ===
+
+  a  b   <-- classified as
+ 30 18 |  a = 1
+ 44 78 |  b = 0
+

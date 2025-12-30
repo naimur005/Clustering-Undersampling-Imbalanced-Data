@@ -1,0 +1,152 @@
+=== Run information ===
+
+Scheme:       weka.classifiers.trees.RandomTree -K 0 -M 1.0 -V 0.001 -S 1
+Relation:     page_blocks-weka.filters.supervised.instance.SpreadSubsample-M1.0-X0.0-S1
+Instances:    882
+Attributes:   11
+              Height
+              Lenght
+              Area
+              Eccen
+              P_black
+              P_and
+              Mean_tr
+              Blackpix
+              Blackand
+              Wb_trans
+              class
+Test mode:    user supplied test set:  size unknown (reading incrementally)
+
+=== Classifier model (full training set) ===
+
+
+RandomTree
+==========
+
+Mean_tr < 3.62
+|   Blackpix < 15.5
+|   |   Mean_tr < 1.77
+|   |   |   Eccen < 31.5
+|   |   |   |   Blackpix < 8.5 : 1 (4/0)
+|   |   |   |   Blackpix >= 8.5
+|   |   |   |   |   Lenght < 6.5 : 0 (3/0)
+|   |   |   |   |   Lenght >= 6.5
+|   |   |   |   |   |   Blackand < 42.5
+|   |   |   |   |   |   |   Lenght < 24.5 : 1 (3/0)
+|   |   |   |   |   |   |   Lenght >= 24.5 : 0 (1/0)
+|   |   |   |   |   |   Blackand >= 42.5 : 0 (2/0)
+|   |   |   Eccen >= 31.5 : 1 (5/0)
+|   |   Mean_tr >= 1.77
+|   |   |   Area < 12.5 : 0 (1/0)
+|   |   |   Area >= 12.5
+|   |   |   |   Blackand < 76.5
+|   |   |   |   |   Mean_tr < 2.71 : 1 (20/0)
+|   |   |   |   |   Mean_tr >= 2.71
+|   |   |   |   |   |   Height < 1.5 : 1 (5/0)
+|   |   |   |   |   |   Height >= 1.5
+|   |   |   |   |   |   |   Eccen < 5.67 : 1 (3/0)
+|   |   |   |   |   |   |   Eccen >= 5.67 : 0 (1/0)
+|   |   |   |   Blackand >= 76.5 : 0 (1/0)
+|   Blackpix >= 15.5
+|   |   P_black < 0.17
+|   |   |   Eccen < 4.71
+|   |   |   |   Blackand < 62.5
+|   |   |   |   |   Lenght < 21 : 0 (2/0)
+|   |   |   |   |   Lenght >= 21 : 1 (1/0)
+|   |   |   |   Blackand >= 62.5 : 1 (22/0)
+|   |   |   Eccen >= 4.71 : 0 (23/0)
+|   |   P_black >= 0.17
+|   |   |   Lenght < 5 : 1 (5/0)
+|   |   |   Lenght >= 5
+|   |   |   |   Eccen < 45.8
+|   |   |   |   |   Eccen < 0.83
+|   |   |   |   |   |   Height < 14.5 : 0 (2/0)
+|   |   |   |   |   |   Height >= 14.5 : 1 (6/0)
+|   |   |   |   |   Eccen >= 0.83
+|   |   |   |   |   |   P_and < 0.53
+|   |   |   |   |   |   |   Area < 151
+|   |   |   |   |   |   |   |   Lenght < 16.5 : 0 (1/0)
+|   |   |   |   |   |   |   |   Lenght >= 16.5 : 1 (2/0)
+|   |   |   |   |   |   |   Area >= 151 : 0 (6/0)
+|   |   |   |   |   |   P_and >= 0.53
+|   |   |   |   |   |   |   Wb_trans < 514
+|   |   |   |   |   |   |   |   Blackand < 89.5
+|   |   |   |   |   |   |   |   |   Area < 127 : 0 (38/0)
+|   |   |   |   |   |   |   |   |   Area >= 127
+|   |   |   |   |   |   |   |   |   |   Area < 130.5 : 1 (1/0)
+|   |   |   |   |   |   |   |   |   |   Area >= 130.5 : 0 (2/0)
+|   |   |   |   |   |   |   |   Blackand >= 89.5 : 0 (281/0)
+|   |   |   |   |   |   |   Wb_trans >= 514
+|   |   |   |   |   |   |   |   P_and < 0.79 : 0 (2/0)
+|   |   |   |   |   |   |   |   P_and >= 0.79 : 1 (1/0)
+|   |   |   |   Eccen >= 45.8
+|   |   |   |   |   P_black < 0.32 : 0 (4/0)
+|   |   |   |   |   P_black >= 0.32 : 1 (9/0)
+Mean_tr >= 3.62
+|   Height < 4.5
+|   |   Blackand < 7.5
+|   |   |   Lenght < 4.5 : 1 (1/0)
+|   |   |   Lenght >= 4.5 : 1 (3/1)
+|   |   Blackand >= 7.5 : 1 (200/0)
+|   Height >= 4.5
+|   |   Eccen < 0.24 : 1 (58/0)
+|   |   Eccen >= 0.24
+|   |   |   Height < 27.5
+|   |   |   |   P_black < 0.2 : 1 (20/0)
+|   |   |   |   P_black >= 0.2
+|   |   |   |   |   Mean_tr < 16.39
+|   |   |   |   |   |   Blackpix < 26.5
+|   |   |   |   |   |   |   Wb_trans < 1.5
+|   |   |   |   |   |   |   |   Height < 7 : 1 (3/0)
+|   |   |   |   |   |   |   |   Height >= 7
+|   |   |   |   |   |   |   |   |   Height < 8.5 : 0 (1/0)
+|   |   |   |   |   |   |   |   |   Height >= 8.5 : 1 (1/0)
+|   |   |   |   |   |   |   Wb_trans >= 1.5
+|   |   |   |   |   |   |   |   Height < 7.5 : 0 (7/0)
+|   |   |   |   |   |   |   |   Height >= 7.5
+|   |   |   |   |   |   |   |   |   Lenght < 7
+|   |   |   |   |   |   |   |   |   |   P_and < 0.73 : 1 (4/0)
+|   |   |   |   |   |   |   |   |   |   P_and >= 0.73 : 0 (1/0)
+|   |   |   |   |   |   |   |   |   Lenght >= 7 : 0 (1/0)
+|   |   |   |   |   |   Blackpix >= 26.5 : 0 (57/0)
+|   |   |   |   |   Mean_tr >= 16.39
+|   |   |   |   |   |   Area < 113 : 0 (2/0)
+|   |   |   |   |   |   Area >= 113 : 1 (11/0)
+|   |   |   Height >= 27.5
+|   |   |   |   Mean_tr < 31.84 : 1 (46/0)
+|   |   |   |   Mean_tr >= 31.84
+|   |   |   |   |   Eccen < 3.16 : 1 (8/0)
+|   |   |   |   |   Eccen >= 3.16 : 0 (1/0)
+
+Size of the tree : 95
+
+Time taken to build model: 0.01 seconds
+
+=== Evaluation on test set ===
+
+Time taken to test model on supplied test set: 0.01 seconds
+
+=== Summary ===
+
+Correctly Classified Instances        1017               92.8767 %
+Incorrectly Classified Instances        78                7.1233 %
+Kappa statistic                          0.6972
+Mean absolute error                      0.0712
+Root mean squared error                  0.2669
+Relative absolute error                 14.2466 %
+Root relative squared error             53.379  %
+Total Number of Instances             1095     
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.924    0.071    0.612      0.924    0.736      0.717    0.927     0.574     1
+                 0.929    0.076    0.990      0.929    0.959      0.717    0.927     0.983     0
+Weighted Avg.    0.929    0.076    0.949      0.929    0.935      0.717    0.927     0.939     
+
+=== Confusion Matrix ===
+
+   a   b   <-- classified as
+ 109   9 |   a = 1
+  69 908 |   b = 0
+
