@@ -50,39 +50,29 @@ python scripts/run_experiment.py --dataset yeast3
 | yeast5 | 1484 | 8 | 32.73 |
 | yeast6 | 1484 | 8 | 41.40 |
 
-### Algorithm
 
-```
-Algorithm: Clustering-Based Under-Sampling (CUS)
+## 📈 Results
 
-Input: Imbalanced dataset D with features X and labels y
-Output: Balanced dataset D'
+- Proposed method achieves **79.63%** average accuracy with Naive Bayes compared to 72.84% with random under-sampling.
+- The clustering-based selection preserves representative samples from the majority class.
+- Combined with normalization, the method shows improved generalization.
 
-1. Split D into majority class (M) and minority class (m)
-2. Calculate centroid C of majority class M:
-   C = mean(M, axis=0)
-3. For each sample xi in M:
-   di = euclidean_distance(xi, C)
-4. Calculate mean distance: μ = mean(d)
-5. For each sample xi in M:
-   δi = |di - μ|
-6. Sort M by δ in ascending order
-7. Select top |m| samples from sorted M as M'
-8. D' = M' ∪ m
-9. Return D'
-```
 
 ## 📚 Citation
+
+If you use this code in your research, please cite:
 
 ```bibtex
 @inproceedings{akash2022clustering,
   title={Clustering-Based Under-Sampling with Normalization in Class-Imbalanced Data},
-  author={Akash, Abdul Hady and Mahi, Fabiha Faiz and Mondal, Tanmoy and 
-          Rahman, Md. Naimur and Ishrak, Ibne Farhan and Rahman, Mohammad Azizur and 
-          Arnob, Shad and Alvee, Sajan Mahamud},
-  booktitle={IEEE International Conference on Current Development in Engineering and Technology (CCET)},
+  author={Akash, Abdul Hady and Mahi, Fabiha Faiz and Mondal, Tanmoy and Rahman, Md. Naimur and Ishrak, Ibne Farhan and Rahman, Mohammad Azizur and Arnob, Shad and Alvee, Sajan Mahamud},
+  booktitle={2022 IEEE International Conference on Current Development in Engineering and Technology (CCET)},
   year={2022},
-  organization={IEEE}
+  organization={IEEE},
+  doi={10.1109/CCET56606.2022.00XXX}
 }
 ```
+## 📧 Contact
+
+- Md. Naimur Rahman - naimur005@gmail.com
 
