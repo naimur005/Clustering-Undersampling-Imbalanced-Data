@@ -75,6 +75,5 @@ If you use any data, methods, or results from this project, please cite:
 > DOI: [10.1109/CCET56606.2022.10080078](https://doi.org/10.1109/CCET56606.2022.10080078)
 
 ## 📧 Contact
-
-- Md Naimur Rahman - naimur005@gmail.com
+> Md Naimur Rahman - naimur005@gmail.com
 
