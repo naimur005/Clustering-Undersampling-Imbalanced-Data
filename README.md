@@ -60,7 +60,7 @@ python scripts/run_experiment.py --dataset yeast3
 
 ## 📚 Citation
 
-If you use this code in your research, please cite:
+If you use any data, methods, or results from this project, please cite:
 
 ```bibtex
 @inproceedings{akash2022clustering,
@@ -72,7 +72,9 @@ If you use this code in your research, please cite:
   doi={10.1109/CCET56606.2022.00XXX}
 }
 ```
+> DOI: [10.1109/CCET56606.2022.10080078](https://doi.org/10.1109/CCET56606.2022.10080078)
+
 ## 📧 Contact
 
-- Md. Naimur Rahman - naimur005@gmail.com
+- Md Naimur Rahman - naimur005@gmail.com
 
